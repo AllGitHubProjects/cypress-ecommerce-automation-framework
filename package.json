@@ -1,0 +1,41 @@
+{
+  "name": "cypress-ecommerce-automation-framework",
+  "version": "1.0.0",
+  "description": "End-to-end Cypress automation framework for an e-commerce user journey (UI + API) on automationexercise.com.",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "npm run pretest && cypress run",
+    "pretest": "rimraf cypress/reports cypress/screenshots cypress/videos",
+    "posttest": "npm run report:merge && npm run report:html",
+    "report:merge": "mochawesome-merge cypress/reports/mocha/*.json > cypress/reports/output.json",
+    "report:html": "marge cypress/reports/output.json -f index -o cypress/reports/html",
+    "test:headed": "cypress run --headed",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "lint": "eslint . --ext .js",
+    "format": "prettier --write \"**/*.{js,json,md,yml}\"",
+    "format:check": "prettier --check \"**/*.{js,json,md,yml}\""
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "qa",
+    "e2e",
+    "ecommerce",
+    "mochawesome"
+  ],
+  "author": "Paramjit Kaur",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^14.3.0",
+    "eslint": "^8.57.1",
+    "eslint-plugin-cypress": "^3.5.0",
+    "mochawesome": "^7.1.3",
+    "mochawesome-merge": "^5.0.0",
+    "mochawesome-report-generator": "^6.2.0",
+    "prettier": "^3.4.2",
+    "rimraf": "^6.0.1"
+  }
+}
