@@ -1,0 +1,33 @@
+{
+  "valid": {
+    "name": "Paramjit Tester",
+    "title": "Mrs",
+    "password": "TestPass123!",
+    "birth_date": "1",
+    "birth_month": "1",
+    "birth_year": "1995",
+    "firstname": "Paramjit",
+    "lastname": "Tester",
+    "company": "QA Demo Co",
+    "address1": "123 Main St",
+    "address2": "Apt 4",
+    "country": "Canada",
+    "zipcode": "M5V3L9",
+    "state": "ON",
+    "city": "Toronto",
+    "mobile_number": "4165551234"
+  },
+  "invalid": {
+    "email": "no-such-user@example.com",
+    "password": "wrong-password",
+    "expectedError": "Your email or password is incorrect!"
+  },
+  "checkoutComment": "Please ship in eco-friendly packaging if possible.",
+  "card": {
+    "name": "Paramjit Tester",
+    "number": "4111111111111111",
+    "cvc": "123",
+    "expiryMonth": "12",
+    "expiryYear": "2030"
+  }
+}

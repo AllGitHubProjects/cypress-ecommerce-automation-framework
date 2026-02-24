@@ -1,0 +1,9 @@
+{
+  "searchTerms": [
+    { "query": "top", "expectedMinResults": 1 },
+    { "query": "dress", "expectedMinResults": 1 },
+    { "query": "jeans", "expectedMinResults": 1 }
+  ],
+  "noMatchQuery": "qzzzxynevermatch",
+  "categories": ["Women", "Men", "Kids"]
+}
